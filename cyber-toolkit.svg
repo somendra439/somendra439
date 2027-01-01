@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="289" viewBox="0 0 1200 289" role="img" aria-label="TECHNICAL TOOLKIT">
+<defs>
+<linearGradient id="bg" x2="1" y2="1">
+<stop stop-color="#101b20"/>
+<stop offset=".58" stop-color="#0d1118"/>
+<stop offset="1" stop-color="#1e152d"/>
+</linearGradient>
+<linearGradient id="accent">
+<stop stop-color="#58e7ac"/>
+<stop offset="1" stop-color="#b59bff"/>
+</linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+<path d="M28 0H0V28" fill="none" stroke="#a5b4c9" stroke-opacity=".045"/>
+</pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="287" rx="18" fill="url(#bg)" stroke="#34414e" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="285" rx="17" fill="url(#grid)"/>
+<text x="26" y="32" font-family="monospace" font-size="17" font-weight="600" fill="#76e6b4" text-anchor="start">03 / TECHNICAL TOOLKIT</text>
+<text x="1172" y="32" font-family="monospace" font-size="14" font-weight="400" fill="#9daac0" text-anchor="end">~/stack</text>
+<path d="M25 47H1175" stroke="url(#accent)" stroke-opacity=".55"/>
+<text x="30" y="80" font-family="monospace" font-size="15" font-weight="600" fill="#9fb4c4" text-anchor="start">LANGUAGES</text>
+<rect x="345" y="62" width="135" height="48" rx="10" fill="#17392e" stroke="#9cf2c8"/>
+<circle cx="362" cy="86" r="4" fill="#9cf2c8"/>
+<text x="373" y="93" font-family="monospace" font-size="19" font-weight="600" fill="#9cf2c8" text-anchor="start">Python</text>
+<rect x="492" y="62" width="100" height="48" rx="10" fill="#27264a" stroke="#cbbaff"/>
+<circle cx="509" cy="86" r="4" fill="#cbbaff"/>
+<text x="520" y="93" font-family="monospace" font-size="19" font-weight="600" fill="#cbbaff" text-anchor="start">C++</text>
+<rect x="604" y="62" width="178" height="48" rx="10" fill="#40341e" stroke="#f7d98a"/>
+<circle cx="621" cy="86" r="4" fill="#f7d98a"/>
+<text x="632" y="93" font-family="monospace" font-size="19" font-weight="600" fill="#f7d98a" text-anchor="start">JavaScript</text>
+<rect x="794" y="62" width="110" height="48" rx="10" fill="#1b3540" stroke="#abe5ff"/>
+<circle cx="811" cy="86" r="4" fill="#abe5ff"/>
+<text x="822" y="93" font-family="monospace" font-size="19" font-weight="600" fill="#abe5ff" text-anchor="start">Dart</text>
+<rect x="916" y="62" width="115" height="48" rx="10" fill="#3d292f" stroke="#ffad9d"/>
+<circle cx="933" cy="86" r="4" fill="#ffad9d"/>
+<text x="944" y="93" font-family="monospace" font-size="19" font-weight="600" fill="#ffad9d" text-anchor="start">Swift</text>
+<path d="M30 125H1170" stroke="#2b3544"/>
+<text x="30" y="153" font-family="monospace" font-size="15" font-weight="600" fill="#9fb4c4" text-anchor="start">APPLICATIONS</text>
+<rect x="345" y="135" width="140" height="48" rx="10" fill="#27264a" stroke="#cbbaff"/>
+<circle cx="362" cy="159" r="4" fill="#cbbaff"/>
+<text x="373" y="166" font-family="monospace" font-size="19" font-weight="600" fill="#cbbaff" text-anchor="start">Flutter</text>
+<rect x="497" y="135" width="140" height="48" rx="10" fill="#40341e" stroke="#f7d98a"/>
+<circle cx="514" cy="159" r="4" fill="#f7d98a"/>
+<text x="525" y="166" font-family="monospace" font-size="19" font-weight="600" fill="#f7d98a" text-anchor="start">SwiftUI</text>
+<rect x="649" y="135" width="125" height="48" rx="10" fill="#1b3540" stroke="#abe5ff"/>
+<circle cx="666" cy="159" r="4" fill="#abe5ff"/>
+<text x="677" y="166" font-family="monospace" font-size="19" font-weight="600" fill="#abe5ff" text-anchor="start">React</text>
+<path d="M30 198H1170" stroke="#2b3544"/>
+<text x="30" y="226" font-family="monospace" font-size="15" font-weight="600" fill="#9fb4c4" text-anchor="start">AI / DATA / ENGINEERING</text>
+<rect x="345" y="208" width="155" height="48" rx="10" fill="#40341e" stroke="#f7d98a"/>
+<circle cx="362" cy="232" r="4" fill="#f7d98a"/>
+<text x="373" y="239" font-family="monospace" font-size="19" font-weight="600" fill="#f7d98a" text-anchor="start">Firebase</text>
+<rect x="512" y="208" width="96" height="48" rx="10" fill="#1b3540" stroke="#abe5ff"/>
+<circle cx="529" cy="232" r="4" fill="#abe5ff"/>
+<text x="540" y="239" font-family="monospace" font-size="19" font-weight="600" fill="#abe5ff" text-anchor="start">SQL</text>
+<rect x="620" y="208" width="175" height="48" rx="10" fill="#3d292f" stroke="#ffad9d"/>
+<circle cx="637" cy="232" r="4" fill="#ffad9d"/>
+<text x="648" y="239" font-family="monospace" font-size="19" font-weight="600" fill="#ffad9d" text-anchor="start">OpenAI API</text>
+<rect x="807" y="208" width="88" height="48" rx="10" fill="#17392e" stroke="#9cf2c8"/>
+<circle cx="824" cy="232" r="4" fill="#9cf2c8"/>
+<text x="835" y="239" font-family="monospace" font-size="19" font-weight="600" fill="#9cf2c8" text-anchor="start">Git</text>
+<rect x="25" y="275" width="1150" height="2" rx="1" fill="url(#accent)" opacity=".6"/>
+</svg>
