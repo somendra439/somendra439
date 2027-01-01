@@ -22,7 +22,7 @@ A voice-first Android prototype for location-based sample stories, private recor
 
 ### Open source
 
-[![DevTrack PR 5609 Unicode truncation fix with regression tests, AI-assisted. Issue 5601, boundary fix, regression tests, maintainer review approved; merge pending.](./cyber-opensource.svg)](https://github.com/Priyanshu-byte-coder/devtrack/pull/5609)
+[![DevTrack PR 5609 Unicode truncation fix with regression tests, AI-assisted. Issue 5601, boundary fix, regression tests, maintainer review approved; merged into main and issue closed.](./cyber-opensource.svg)](https://github.com/Priyanshu-byte-coder/devtrack/pull/5609)
 
 [**View pull request ↗**](https://github.com/Priyanshu-byte-coder/devtrack/pull/5609) &nbsp;·&nbsp; [**Repositories ↗**](https://github.com/somendra439?tab=repositories) &nbsp;·&nbsp; [**LeetCode ↗**](https://leetcode.com/u/Aware011/)
 
