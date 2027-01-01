@@ -22,7 +22,7 @@
 <text x="45" y="99" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#f2efff" text-anchor="start">DevTrack  ·  PR #5609</text>
 <text x="45" y="128" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#c9c1dd" text-anchor="start">Unicode truncation fix + regression tests (AI-assisted)</text>
 <rect x="896" y="82" width="252" height="44" rx="9" fill="#1b3a2d" stroke="#4f856b"/>
-<text x="1022" y="110" font-family="monospace" font-size="16" font-weight="600" fill="#9df5ca" text-anchor="middle">REVIEW APPROVED</text>
+<text x="1022" y="110" font-family="monospace" font-size="16" font-weight="600" fill="#9df5ca" text-anchor="middle">MERGED INTO MAIN</text>
 <circle cx="46" cy="185" r="11" fill="#2b6a50" stroke="#82e6b5" stroke-width="2"/>
 <text x="46" y="190" font-family="monospace" font-size="14" font-weight="600" fill="#baf5d6" text-anchor="middle">✓</text>
 <text x="67" y="190" font-family="monospace" font-size="15" font-weight="400" fill="#93d8b7" text-anchor="start">Issue #5601</text>
@@ -39,9 +39,9 @@
 <text x="742" y="190" font-family="monospace" font-size="14" font-weight="600" fill="#baf5d6" text-anchor="middle">✓</text>
 <text x="763" y="190" font-family="monospace" font-size="15" font-weight="400" fill="#93d8b7" text-anchor="start">Review approved</text>
 <path d="M755 200H953" stroke="#3d4b54" stroke-dasharray="3 4"/>
-<circle cx="974" cy="185" r="11" fill="#3a324b" stroke="#bca9f7" stroke-width="2"/>
-<text x="974" y="190" font-family="monospace" font-size="14" font-weight="600" fill="#e0d2ff" text-anchor="middle">…</text>
-<text x="995" y="190" font-family="monospace" font-size="15" font-weight="400" fill="#cbbaff" text-anchor="start">Merge pending</text>
-<text x="29" y="226" font-family="monospace" font-size="15" font-weight="600" fill="#bca9f7" text-anchor="start">STATUS: OPEN / MERGE PENDING</text>
+<circle cx="974" cy="185" r="11" fill="#2b6a50" stroke="#82e6b5" stroke-width="2"/>
+<text x="974" y="190" font-family="monospace" font-size="14" font-weight="600" fill="#baf5d6" text-anchor="middle">✓</text>
+<text x="995" y="190" font-family="monospace" font-size="15" font-weight="400" fill="#93d8b7" text-anchor="start">Merged</text>
+<text x="29" y="226" font-family="monospace" font-size="15" font-weight="600" fill="#9df5ca" text-anchor="start">STATUS: MERGED / ISSUE CLOSED</text>
 <rect x="25" y="234" width="1150" height="2" rx="1" fill="url(#accent)" opacity=".6"/>
 </svg>
